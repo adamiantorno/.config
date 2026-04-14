@@ -1,5 +1,6 @@
+
 return {
-	-- rose-pine (active)
+	-- colorscheme: rose-pine (active)
 	{
 		"rose-pine/neovim",
 		name = "rose-pine",
@@ -14,8 +15,14 @@ return {
 			vim.cmd.colorscheme("rose-pine")
 		end
 	},
+    -- status bar
     {
-        "nvim-tree/nvim-web-devicons",
-        opts = {}
-    }
+        "nvim-lualine/lualine.nvim",
+        opts = {
+            options = {
+                theme = "auto",
+            }
+        }
+    },
+
 }
